@@ -11,7 +11,7 @@ In readme are described the current compressed file extensions supported.
 ```
 3. Decompress files in another this (not the current dir)
 ```Bash
-./dpress.sh -d b.zip file.txt dir_target
+./dpress.sh -d b.zip dir_target
 ```
 
 4. Create new compressed file from a file/dir
