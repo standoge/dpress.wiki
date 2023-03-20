@@ -1,25 +1,27 @@
 In readme are described the current compressed file extensions supported.
 
-1. Decompress a file. 
+## Extraction
+Extract a file. 
 ```Bash
-./dpress.sh a.rar
+./dpress e f.tar.gz
+```
+Extract files in another this (not the current dir)
+```Bash
+./dpress e f.tar.gz dir_target
+```
+Extract a list of files from a list in .txt file. One file name per file line and files in the list must be in the current dir.
+```Bash
+./dpress -r list_of_files.txt
+```
+## Compression
+Create new compressed file from a file/dir
+```Bash
+./dpress c f.zip a.txt
+```
+## Others
+List files from a compressed file
+```Bash
+./dpress l f.tar
 ```
 
-2. List files from a compressed file
-```Bash
-./dpress.sh -l a.tar
-```
-3. Decompress files in another this (not the current dir)
-```Bash
-./dpress.sh -d b.zip dir_target
-```
 
-4. Create new compressed file from a file/dir
-```Bash
-./dpress.sh b.zip a.txt
-```
-
-5. Decompress a list of files from a list in .txt file. One file name per file line and files in the list must be in the current dir.
-```Bash
-./dpress.sh -r list_of_files.txt
-```
