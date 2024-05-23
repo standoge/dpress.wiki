@@ -1,4 +1,4 @@
-# Install dependencies
+# Install dependencies 📦 
 
 To install dependencies you've to use the `requirements` file. Execute given it as argument your `OS`
 
